@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DataPulse Solutions | هندسة البيانات وحلول التحليل الذكي</title>
+    <meta
+      name="description"
+      content="DataPulse Solutions تقدم حلول هندسة البيانات، أتمتة مسارات ETL، إدارة استعلامات SQL، ولوحات تحكم Power BI التفاعلية."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Tajawal:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <!-- ===== Header ===== -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="34" height="34">
+              <circle
+                cx="20"
+                cy="20"
+                r="18"
+                fill="none"
+                stroke="var(--blue)"
+                stroke-width="1.4"
+                opacity=".5"
+              />
+              <path
+                d="M4 20 H14 L18 10 L22 30 L26 20 H36"
+                fill="none"
+                stroke="var(--blue)"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="brand-name" dir="ltr"
+            >DataPulse<span class="brand-name-accent">.</span></span
+          >
+        </a>
+
+        <nav class="main-nav" id="main-nav">
+          <a href="#top">الرئيسية</a>
+          <a href="#services">خدماتنا</a>
+          <a href="#features">مميزاتنا</a>
+          <a href="#contact">تواصل معنا</a>
+        </nav>
+
+        <a href="#contact" class="btn btn-ghost nav-cta">احجز استشارتك</a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ===== Hero ===== -->
+      <section class="hero" id="hero">
+        <div class="container hero-inner">
+          <p class="eyebrow" dir="ltr">
+            DATA ENGINEERING &amp; ANALYTICS STUDIO
+          </p>
+
+          <h1 class="hero-title" dir="ltr">DataPulse Solutions</h1>
+          <p class="hero-subtitle" dir="ltr">
+            Empowering Growth Through Smart Data Engineering
+          </p>
+
+          <p class="hero-desc">
+            أهلاً بك! معك <strong>عمر جهاد الدين</strong> — Data Engineer &amp;
+            Analytics Specialist. نساعد الشركات على تحويل البيانات المعقدة إلى
+            مسارات منظمة وقرارات استراتيجية دقيقة.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              احجز استشارتك الآن
+              <span class="btn-sub" dir="ltr">Contact Us</span>
+            </a>
+            <a href="#services" class="btn btn-text">تعرف على خدماتنا ↓</a>
+          </div>
+        </div>
+
+        <!-- Signature element: animated data pulse line -->
+        <div class="pulse-wrap" aria-hidden="true">
+          <svg
+            class="pulse-svg"
+            viewBox="0 0 1200 160"
+            preserveAspectRatio="none"
+          >
+            <line x1="0" y1="130" x2="1200" y2="130" class="pulse-baseline" />
+            <path
+              class="pulse-line"
+              d="M0,130 L120,130 L150,130 L170,40 L190,150 L210,80 L230,130 L420,130 L450,130 L470,55 L492,130 L640,130 L665,130 L685,25 L706,160 L726,90 L748,130 L940,130 L965,130 L985,60 L1006,130 L1200,130"
+              fill="none"
+            />
+            <circle class="pulse-dot" r="4.5" cx="170" cy="40" />
+            <circle class="pulse-dot" r="4.5" cx="470" cy="55" />
+            <circle class="pulse-dot" r="4.5" cx="685" cy="25" />
+            <circle class="pulse-dot" r="4.5" cx="985" cy="60" />
+          </svg>
+        </div>
+      </section>
+
+      <!-- ===== Services ===== -->
+      <section class="services" id="services">
+        <div class="container">
+          <p class="section-eyebrow" dir="ltr">/ 01 — SERVICES</p>
+          <h2 class="section-title">خدماتنا</h2>
+          <p class="section-desc">
+            من استخراج البيانات الخام وحتى القرار الاستراتيجي — مسار عمل واحد
+            متكامل.
+          </p>
+
+          <div class="pipeline">
+            <article class="service-card">
+              <span class="service-index" dir="ltr">01</span>
+              <h3 dir="ltr">Automated ETL Pipelines</h3>
+              <p>
+                بناء أتمتة مسارات البيانات لربط وتكامل قواعد البيانات، من المصدر
+                حتى الوجهة، دون تدخل يدوي متكرر.
+              </p>
+            </article>
+
+            <div class="pipeline-connector" aria-hidden="true">
+              <svg viewBox="0 0 100 24" preserveAspectRatio="none">
+                <line x1="0" y1="12" x2="88" y2="12" class="connector-line" />
+                <path
+                  d="M82 5 L92 12 L82 19"
+                  fill="none"
+                  class="connector-arrow"
+                />
+              </svg>
+            </div>
+
+            <article class="service-card">
+              <span class="service-index" dir="ltr">02</span>
+              <h3 dir="ltr">Advanced SQL Querying</h3>
+              <p>
+                إدارة وتحسين أداء واستعلامات قواعد البيانات الضخمة، لضمان سرعة
+                استجابة ودقة في كل عملية بحث.
+              </p>
+            </article>
+
+            <div class="pipeline-connector" aria-hidden="true">
+              <svg viewBox="0 0 100 24" preserveAspectRatio="none">
+                <line x1="0" y1="12" x2="88" y2="12" class="connector-line" />
+                <path
+                  d="M82 5 L92 12 L82 19"
+                  fill="none"
+                  class="connector-arrow"
+                />
+              </svg>
+            </div>
+
+            <article class="service-card">
+              <span class="service-index" dir="ltr">03</span>
+              <h3 dir="ltr">Interactive Power BI Dashboards</h3>
+              <p>
+                تصميم لوحات تحكم تفاعلية لمتابعة مؤشرات الأداء الحيوية (KPIs)
+                واتخاذ القرار في الوقت الفعلي.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Features ===== -->
+      <section class="features" id="features">
+        <div class="container">
+          <p class="section-eyebrow" dir="ltr">/ 02 — WHY DATAPULSE</p>
+          <h2 class="section-title">مميزاتنا</h2>
+          <p class="section-desc">
+            نتعامل مع بياناتك كما نتعامل مع مشروعنا الخاص — بدقة، وشفافية،
+            ومتابعة حتى بعد التسليم.
+          </p>
+
+          <div class="features-grid">
+            <div class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                >
+                  <path d="M9 12a3 3 0 106 0 3 3 0 00-6 0z" />
+                  <path d="M4 12H2M22 12h-2M12 4V2M12 22v-2" />
+                  <circle cx="12" cy="12" r="9" />
+                </svg>
+              </span>
+              <h3>تكامل سلس مع الأنظمة</h3>
+              <p>
+                ربط قواعد البيانات ومصادر البيانات المختلفة مع أنظمتك الحالية
+                دون تعطيل سير العمل اليومي.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                >
+                  <path d="M20 6L9 17l-5-5" />
+                </svg>
+              </span>
+              <h3>جودة ودقة البيانات</h3>
+              <p>
+                تنظيف ومطابقة البيانات بمعايير صارمة، لضمان قرارات مبنية على
+                أرقام موثوقة لا افتراضات.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                >
+                  <path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" />
+                </svg>
+              </span>
+              <h3>تسليم سريع ومنظم</h3>
+              <p>
+                خطة عمل واضحة بمراحل محددة، تصل بك إلى نتائج قابلة للاستخدام
+                الفعلي في وقت قياسي.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                >
+                  <path d="M3 12a9 9 0 0118 0" />
+                  <path d="M21 12v4a2 2 0 01-2 2h-1" />
+                  <rect x="3" y="12" width="4" height="6" rx="1" />
+                  <rect x="17" y="12" width="4" height="6" rx="1" />
+                </svg>
+              </span>
+              <h3>دعم ومتابعة مستمرة</h3>
+              <p>
+                تواصل مباشر بعد التسليم لأي تعديل أو استفسار — نعتبر المشروع
+                شراكة لا تنتهي بالتسليم.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Contact ===== -->
+      <section class="contact" id="contact">
+        <div class="container contact-inner">
+          <div class="contact-info">
+            <p class="section-eyebrow" dir="ltr">/ 03 — GET IN TOUCH</p>
+            <h2 class="section-title">تواصل معنا</h2>
+            <p class="section-desc">
+              عندك بيانات تحتاج تنظيم، أو فكرة عن لوحة تحكم بتحلم بيها؟ خبرني
+              عنها وهنحولها لخطة عمل واضحة.
+            </p>
+            <a
+              class="contact-email"
+              dir="ltr"
+              href="mailto:omar.gehad.analytics@gmail.com"
+              >omar.gehad.analytics@gmail.com</a
+            >
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <label for="name">الاسم</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="اسمك الكامل"
+                required
+              />
+            </div>
+            <div class="form-row">
+              <label for="email">البريد الإلكتروني</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="example@email.com"
+                dir="ltr"
+                required
+              />
+            </div>
+            <div class="form-row">
+              <label for="message">الرسالة</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="اكتب لنا تفاصيل مشروعك..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit">
+              إرسال الرسالة
+            </button>
+            <p
+              class="form-status"
+              id="form-status"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span class="brand-name" dir="ltr"
+          >DataPulse<span class="brand-name-accent">.</span></span
+        >
+        <p>
+          © <span id="year"></span> DataPulse Solutions — جميع الحقوق محفوظة.
+        </p>
+        <a dir="ltr" href="mailto:omar.gehad.analytics@gmail.com"
+          >omar.gehad.analytics@gmail.com</a
+        >
+      </div>
+    </footer>
+
+    <button
+      id="back-to-top"
+      class="back-to-top"
+      aria-label="العودة لأعلى الصفحة"
+      title="العودة لأعلى"
+    >
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M12 19V5" />
+        <path d="M5 12l7-7 7 7" />
+      </svg>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
